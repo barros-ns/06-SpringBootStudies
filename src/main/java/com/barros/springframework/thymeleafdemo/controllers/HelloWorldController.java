@@ -3,6 +3,8 @@ package com.barros.springframework.thymeleafdemo.controllers;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
@@ -15,7 +17,7 @@ public class HelloWorldController {
     } //Added just for tests. It redirects to the form
 
     //Controller to show initial form
-    @RequestMapping("/showform")
+    @GetMapping("/showform")
     public String showForm(){
         return "helloworld-form";
     }
@@ -45,7 +47,7 @@ public class HelloWorldController {
         return "helloworld";
     }
 
-    @RequestMapping("/processformversionthree")
+    @PostMapping("/processformversionthree")
     public String processFormVersionThree(@RequestParam("studentName") String name, Model model){
 
         //Convert to upper
