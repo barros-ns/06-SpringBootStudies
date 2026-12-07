@@ -2,10 +2,15 @@
 <html xmlns:th="http://thymeleaf.org">
 <head>
     <title>Thymeleaf Demo</title>
-    <!--Link to Css File-->
-    <link rel="stylesheet" th:href="@{/css/demo.css}"
 </head>
 
-<h1 th:text = "'Name: ' + ${myName}"/>
-<p th:text="'Time on the server is ' + ${theDate}" class="funny"/>
+<body>
+<h1>Hello World From Spring!!</h1>
+<br>
+
+<p>
+    Student name:
+    <span th:text="${param.studentName}"/>
+</p>
+</body>
 </html>
