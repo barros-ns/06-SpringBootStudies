@@ -13,7 +13,7 @@ public class HelloWorldController {
 
     @RequestMapping("/")
     public String redirect(){
-        return "redirect:/showform";
+        return "redirect:/studentForm";
     } //Added just for tests. It redirects to the form
 
     //Controller to show initial form
