@@ -26,6 +26,11 @@
                         th:value="${tempLang}"
                         th:text="${tempLang}">
     <br><br>
+    <label>Favorite Operational System</label>
+    <input type="checkbox" th:field="*{favoriteOS}" th:value="Linux">Linux</input>
+    <input type="checkbox" th:field="*{favoriteOS}" th:value="macOS">macOS</input>
+    <input type="checkbox" th:field="*{favoriteOS}" th:value="'Microsoft Windows'">Microsoft Windows</input>
+    <br><br>
     <input type="submit" value="Submit"/>
 
 

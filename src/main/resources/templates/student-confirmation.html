@@ -15,6 +15,11 @@
 <p>
     Favourite Language: <span th:text="${student.favoriteLanguage}"/>
 </p>
-
+<p>
+ Favourite OS: <!--   <span th:each="tempOS, status: ${student.favoriteOS}" th:text="${tempOS + (status.last ? ';' : ', ')}"/>-->
+<ul>
+    <li th:each="tempOS : ${student.favoriteOS}" th:text="${tempOS}"/>
+</ul>
+</p>
 </body>
 </html>
