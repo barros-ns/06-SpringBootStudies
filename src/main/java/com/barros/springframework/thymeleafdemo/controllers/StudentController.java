@@ -19,6 +19,9 @@ public class StudentController {
     @Value("${languages}")
     private List<String> languages;
 
+    @Value("${systems}")
+    private List<String> systems;
+
     @GetMapping("/studentForm")
     public String showForm(Model model){
         //Create a new Student Object
@@ -33,6 +36,9 @@ public class StudentController {
 
         //add list of programming languages to the model
         model.addAttribute("languages",languages);
+
+        //add list of systems to the model
+        model.addAttribute("systems",systems);
 
         return "student-form";
     }

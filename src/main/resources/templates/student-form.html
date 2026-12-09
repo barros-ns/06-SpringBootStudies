@@ -14,22 +14,24 @@
     <label>Last Name</label>
     <input type="text" th:field="*{lastName}"/>
     <br><br>
-    <label>Country</label>
+    <label>Country:</label>
     <select th:field="*{country}">
         <option th:each="tempCountry : ${countries}" th:value="${tempCountry}" th:text="${tempCountry}"/>
 
     </select>
     <br><br>
-    <label>Favorite Programming Language</label>
+    <label>Favorite Programming Language:</label>
     <input type="radio" th:field="*{favoriteLanguage}"
                         th:each="tempLang : ${languages}"
                         th:value="${tempLang}"
                         th:text="${tempLang}">
     <br><br>
-    <label>Favorite Operational System</label>
-    <input type="checkbox" th:field="*{favoriteOS}" th:value="Linux">Linux</input>
-    <input type="checkbox" th:field="*{favoriteOS}" th:value="macOS">macOS</input>
-    <input type="checkbox" th:field="*{favoriteOS}" th:value="'Microsoft Windows'">Microsoft Windows</input>
+    <label>Favorite Operational System:</label>
+    <input type="checkbox"
+           th:each="tempOS: ${systems}"
+           th:field="*{favoriteOS}"
+           th:value="${tempOS}"
+           th:text="${tempOS}">
     <br><br>
     <input type="submit" value="Submit"/>
 
